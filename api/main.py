@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 
 app = FastAPI(
     title="Knowledge AI Assistant",
-    description="PDF-based RAG chatbot API",
+    docs_url="/docs"   description="PDF-based RAG chatbot API",
     version="1.0.0"
 )
 
